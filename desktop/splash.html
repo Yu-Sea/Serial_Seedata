@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'unsafe-inline'; img-src 'self' data:"
+    />
+    <style>
+      * { box-sizing: border-box; }
+      html, body { height: 100%; margin: 0; }
+      body {
+        display: grid;
+        place-items: center;
+        background:
+          radial-gradient(320px 240px at 72% 8%, rgba(185,111,50,.10), transparent 70%),
+          radial-gradient(280px 220px at 12% 96%, rgba(42,143,168,.07), transparent 70%),
+          #f2efe8;
+        color: #2a2b26;
+        font-family: "Segoe UI", "Microsoft YaHei UI", system-ui, sans-serif;
+        overflow: hidden;
+      }
+      .card {
+        width: 100%;
+        height: 100%;
+        padding: 38px 34px 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        border: 1px solid rgba(42,43,38,.08);
+        border-radius: 22px;
+        background: linear-gradient(155deg, #fffdf8, #f4f0e6);
+        box-shadow: 0 30px 80px rgba(69,56,37,.16);
+      }
+      svg { filter: drop-shadow(0 10px 24px rgba(69,56,37,.18)); margin-bottom: 4px; }
+      h1 { margin: 0; font-size: 20px; letter-spacing: -.035em; font-weight: 600; }
+      p { margin: 0; color: #6f6a60; font-size: 10.5px; letter-spacing: .02em; }
+      .bar { width: 130px; height: 2px; border-radius: 99px; background: rgba(42,43,38,.09); overflow: hidden; margin-top: 18px; }
+      .bar span { display: block; width: 42%; height: 100%; background: linear-gradient(90deg, transparent, #b96f32, transparent); animation: slide 1.3s ease-in-out infinite; }
+      .hint { position: absolute; bottom: 13px; font-size: 8px; letter-spacing: .15em; text-transform: uppercase; color: #9a9386; }
+      @keyframes slide { from { transform: translateX(-130%); } to { transform: translateX(330%); } }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <svg width="58" height="58" viewBox="0 0 48 48" fill="none">
+        <defs>
+          <linearGradient id="p" x1="8" y1="6" x2="36" y2="40" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#AFC7FF"/><stop offset="1" stop-color="#7C8CFF"/>
+          </linearGradient>
+          <linearGradient id="i" x1="30" y1="10" x2="44" y2="26" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#C0A6FF"/><stop offset="1" stop-color="#A98BFF"/>
+          </linearGradient>
+        </defs>
+        <rect width="48" height="48" rx="15" fill="#111114"/>
+        <circle cx="23" cy="24" r="12.2" stroke="url(#p)" stroke-width="2.6"/>
+        <circle cx="23" cy="24" r="2.4" fill="#8FAEFF"/>
+        <circle cx="35.5" cy="15" r="4.2" fill="url(#i)"/>
+        <circle cx="35.5" cy="15" r="7" stroke="#C0A6FF" stroke-opacity=".18"/>
+      </svg>
+      <h1>Serial Seedata</h1>
+      <p>串口数据可视化调试台 · 正在启动</p>
+      <div class="bar"><span></span></div>
+      <div class="hint">local · portable · read-only web</div>
+    </div>
+  </body>
+</html>

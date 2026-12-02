@@ -1,0 +1,25 @@
+{
+  "name": "serial-seedata",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Serial Seedata — a portable serial waveform workbench",
+  "author": "Serial Seedata contributors",
+  "license": "MIT",
+  "workspaces": [
+    "web",
+    "desktop"
+  ],
+  "scripts": {
+    "dev:web": "npm --workspace web run dev",
+    "build:web": "npm --workspace web run build",
+    "typecheck": "npm --workspace web run typecheck",
+    "dev:backend": "node scripts/run-backend.mjs --mode desktop",
+    "dev:desktop": "node scripts/dev-desktop.mjs",
+    "start": "node scripts/dev-desktop.mjs --production",
+    "start:web": "node scripts/run-web.mjs",
+    "desktop": "npm --workspace desktop run start",
+    "package:win": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/package_windows.ps1",
+    "package:linux": "bash scripts/package_linux_arm64.sh",
+    "test": "python -m unittest discover -s tests -v"
+  }
+}

@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "serial-seedata"
+version = "2.0.0"
+description = "A portable serial waveform workbench with a React UI, FastAPI backend and read-only web mode."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Serial Seedata contributors" }]
+license = { text = "MIT" }
+keywords = ["serial", "plotter", "uart", "pid", "fastapi", "react", "canvas", "arm64"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering",
+    "Topic :: System :: Hardware",
+]
+dependencies = [
+    "fastapi>=0.115,<1",
+    "uvicorn>=0.30,<1",
+    "websockets>=12,<16",
+    "pyserial>=3.5,<4",
+    "numpy>=1.24,<3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "httpx>=0.27,<1",
+    "pyinstaller>=6.10,<7",
+]
+
+[project.scripts]
+serial-seedata-server = "serial_seedata.server:main"
+
+[tool.setuptools]
+packages = ["serial_seedata"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

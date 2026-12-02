@@ -1,0 +1,8 @@
+# Serial Seedata backend for Ubuntu 22.04+ / Debian ARM64 (Orange Pi 5 Pro,
+# RDK S100) and Windows.  All packages are pure Python or provide aarch64
+# manylinux wheels; there is no Qt, Chromium or OpenGL dependency.
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+websockets>=12,<16
+pyserial>=3.5,<4
+numpy>=1.24,<3

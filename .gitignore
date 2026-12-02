@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.venv-*/
+.env
+
+# Node / frontend
+node_modules/
+web/dist/
+.npm-cache/
+.electron-cache/
+.electron-builder-cache/
+.uv-cache/
+*.tsbuildinfo
+
+# Build outputs
+build/
+dist/
+release/
+*.spec.bak
+*.egg-info/
+.eggs/
+wheels/
+
+# PyInstaller
+*.manifest
+*.toc
+
+# Local portable data (created at runtime next to the app)
+data/
+exports/
+SerialSeedata-data/
+.serialseedata-data/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+.tmp/
+diagnostics/
+
+# Local video work (not part of the GitHub release)
+video/
+
+# Local portable tooling (Git, etc.)
+.tools/
+
+# Test artifacts
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
